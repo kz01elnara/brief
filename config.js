@@ -8,5 +8,5 @@
 //
 // Токен бота сюда писать НЕЛЬЗЯ: файл публичный. Токен хранится только в настройках воркера.
 window.BRIEF_CONFIG = {
-  endpoint: ""
+  endpoint: "https://silent-tooth-e87d.kz01elnara.workers.dev"
 };
